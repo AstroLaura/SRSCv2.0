@@ -2,6 +2,8 @@
 This repository accompanies the SRSCv2.0 paper and Zenodo database. It is intended to share how the supplementary material was obtained and provide the code needed to produce the plots in the paper.
 This may be especially useful for anyone wishing to plot a Guedel-Benz relation showing the stars in the SRSC.
 
+If you use this repository, please cite <a href="[https://pypi.org/project/pygdsm/](https://scixplorer.org/abs/2024PASA...41...84D/abstract)">SRSCv1.0</a> and SRSCv2.0 (submitted to the ArXiv and to PASA).
+
 To run these notebooks you should download the files in the Zenodo. The only files not required are the Stokes I and Stokes V cutouts.
 
 The notebooks here are:
