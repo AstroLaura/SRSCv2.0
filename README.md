@@ -7,36 +7,32 @@ If you use this repository, please cite <a href="https://scixplorer.org/abs/2024
 To run these notebooks you should download the files in the Zenodo. The only files not required are the Stokes I and Stokes V cutouts.
 
 The notebooks here are:
-<ul>
-    <li>Get_Gaia_Info.ipynb - the jupyter notebook demonstrating how the Gaia DR3, Gaia EDR3, and Gaia DPAC GSPhot information was downloaded and matched to the SRSC</li>
-    <li>Get_Xray_info.ipynb - the jupyter notebook demonstrating how the eROSITA and ROSAT information was matched to the SRSC  </li>
-  <li>Median_Radio.ipynb - the jupyter notebook showing how the summary of the radio flux densities and luminosities for each source was calculated</li>
-  <li>Get_TARS_WISE_ScoCen.ipynb - the jupyter notebook showing how the TARS, WISE, and Sco-Cen matching was done </li>
-  <li>Plotting.ipynb - the jupyter notebook showing how the plots in the paper were made</li>
-</ul>
+- `Get_Gaia_Info.ipynb` - the Jupyter notebook demonstrating how the Gaia DR3, Gaia EDR3, and Gaia DPAC GSPhot information was downloaded and matched to the SRSC
+- `Get_Xray_info.ipynb` - the Jupyter notebook demonstrating how the eROSITA and ROSAT information was matched to the SRSC
+- `Median_Radio.ipynb` - the Jupyter notebook showing how the summary of the radio flux densities and luminosities for each source was calculated
+- Get_TARS_WISE_ScoCen.ipynb` - the jupyter notebook showing how the TARS, WISE, and Sco-Cen matching was done 
+- `Plotting.ipynb` - the Jupyter notebook showing how the plots in the paper were made
 
 All of the notebooks require:
-<ul>
-  <li>numpy</li>
-  <li>pandas</li>
-  <li>astropy</li>
-  <li>astroquery</li>
-  <li>matplotib</li>
-  <li>pygdsm</li>
-  <li>skymapper</li>  
-</ul>
+- `numpy`
+- `pandas`
+- `astropy`
+- `astroquery`
+- `matplotib`
+- `pygdsm`
+- `skymapper` 
 
-Other required python packages for plotting.ipynb:
+Other required python packages for `Plotting.ipynb`:
 <ul>
   <li><a href="https://pypi.org/project/pygdsm/">pygdsm</a></li>
   <li><a href="https://pypi.org/project/skymapper/)">skymapper</a></li>
 </ul>
 
-All of the files required to make the plots (Plotting.ipynb) are already available in the Zenodo database. If you download the files, you do not need to run the other notebooks.
+All of the files required to make the plots (`Plotting.ipynb`) are already available in the Zenodo database. If you download the files, you do not need to run the other notebooks.
 
 ## Bonus CASDA notebooks
 
-I've included two bonus notebooks: CASDA_Cutout_Demo.ipynb and CASDA_ComponentCatalogue_Demo.ipynb
+I've included two bonus notebooks: `CASDA_Cutout_Demo.ipynb` and `CASDA_ComponentCatalogue_Demo.ipynb`
 
 You might've tried accessing CASDA through <a href="[https://pypi.org/project/pygdsm/](https://data.csiro.au/domain/casdaObservation)">the web interface before</a>. The web interface is great! Until you're trying to download a bunch of data products for a large set of sources.
 
